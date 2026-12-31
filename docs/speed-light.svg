@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 268" width="760" height="268" role="img" aria-labelledby="t d" font-family="system-ui,-apple-system,'Segoe UI',sans-serif">
+<title id="t">Reply speed of Qwen 3.6 35B on one laptop</title>
+<desc id="d">Best run of each, in tokens per second: Ollama with the original file, 22.3 GB: 32.9; RigTune with the 2-bit copy, 11.7 GB, RAM limited to 12 GB: 43.4; RigTune with the 3-bit copy, 14.7 GB: 58.5.</desc>
+<rect width="760" height="268" rx="8" fill="#ffffff"/>
+<text x="24" y="34" font-size="17" font-weight="600" fill="#191919">Qwen 3.6 35B on a laptop with 8 GB of graphics memory</text>
+<text x="24" y="56" font-size="13" fill="#666666">Reply speed in tokens per second, best run of each. Higher is better.</text>
+<line x1="300" x2="300" y1="78" y2="222" stroke="#c2c2c2"/><text x="300" y="242" font-size="12" text-anchor="middle" fill="#666666">0</text>
+<line x1="433.3333333333333" x2="433.3333333333333" y1="78" y2="222" stroke="#e7e7e7"/><text x="433.3333333333333" y="242" font-size="12" text-anchor="middle" fill="#666666">20</text>
+<line x1="566.6666666666666" x2="566.6666666666666" y1="78" y2="222" stroke="#e7e7e7"/><text x="566.6666666666666" y="242" font-size="12" text-anchor="middle" fill="#666666">40</text>
+<line x1="700" x2="700" y1="78" y2="222" stroke="#e7e7e7"/><text x="700" y="242" font-size="12" text-anchor="middle" fill="#666666">60</text>
+<text x="24" y="100" font-size="14" font-weight="600" fill="#191919">Ollama</text><text x="24" y="117" font-size="12" fill="#666666">original file, 22.3 GB</text>
+<path d="M300 92H515.3333333333334a4 4 0 0 1 4 4V110a4 4 0 0 1 -4 4H300Z" fill="#9c9c9c"/><text x="527.3333333333334" y="108" font-size="14" font-weight="600" fill="#191919">32.9</text>
+<text x="24" y="146" font-size="14" font-weight="600" fill="#191919">RigTune</text><text x="24" y="163" font-size="12" fill="#666666">2-bit copy, 11.7 GB, RAM limited to 12 GB</text>
+<path d="M300 138H585.3333333333333a4 4 0 0 1 4 4V156a4 4 0 0 1 -4 4H300Z" fill="#257de0"/><text x="597.3333333333333" y="154" font-size="14" font-weight="600" fill="#191919">43.4</text>
+<text x="24" y="192" font-size="14" font-weight="600" fill="#191919">RigTune</text><text x="24" y="209" font-size="12" fill="#666666">3-bit copy, 14.7 GB</text>
+<path d="M300 184H686a4 4 0 0 1 4 4V202a4 4 0 0 1 -4 4H300Z" fill="#257de0"/><text x="698" y="200" font-size="14" font-weight="600" fill="#191919">58.5</text>
+</svg>

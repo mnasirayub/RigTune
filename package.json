@@ -1,0 +1,24 @@
+{
+  "name": "rigtune",
+  "version": "0.1.0",
+  "description": "Run local AI models (GGUF) as fast as your PC allows, with settings measured on your own hardware.",
+  "keywords": ["llm", "gguf", "llama.cpp", "ollama", "local-ai", "moe", "benchmark", "low-end"],
+  "homepage": "https://github.com/mnasirayub/RigTune#readme",
+  "bugs": "https://github.com/mnasirayub/RigTune/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mnasirayub/RigTune.git"
+  },
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "bin": {
+    "rigtune": "bin/rigtune.js"
+  },
+  "files": ["bin", "src", "CHANGELOG.md"],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  }
+}
